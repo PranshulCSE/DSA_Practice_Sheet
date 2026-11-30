@@ -50,6 +50,7 @@ This repo is a personal practice log built while preparing for placements — so
 | ------- |
 | [0007-reverse-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0050-powx-n) |
 | [0171-excel-sheet-column-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0171-excel-sheet-column-number) |
@@ -67,6 +68,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
@@ -118,6 +120,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0171-excel-sheet-column-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
