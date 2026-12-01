@@ -75,6 +75,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## Two Pointers
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -121,6 +122,7 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
@@ -159,4 +161,20 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
