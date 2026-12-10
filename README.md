@@ -70,6 +70,7 @@ This repo is a personal practice log built while preparing for placements — so
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
@@ -126,6 +127,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0405-convert-a-number-to-hexadecimal) |
