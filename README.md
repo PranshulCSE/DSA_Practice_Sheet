@@ -73,6 +73,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 ## Two Pointers
 |  |
@@ -131,6 +132,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0412-fizz-buzz) |
@@ -166,6 +168,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 ## String Matching
 |  |
