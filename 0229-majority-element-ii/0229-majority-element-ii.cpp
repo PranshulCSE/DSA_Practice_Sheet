@@ -1,48 +1,34 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-        int majority1 = 0;
-        int majority2 = 0;
-        int count1 = 0;
-        int count2 = 0;
+         int seat1=0,seat2=0;
+         int vote1=0,vote2=0;
+         int n=nums.size();
 
-        for (const int num : nums) {
-            if (num == majority1) {
-                count1++;
-            } else if (num == majority2) {
-                count2++;
-            } else if (count1 == 0) {
-                majority1 = num;
-                count1++;
-            } else if (count2 == 0) {
-                majority2 = num;
-                count2++;
-            } else {
-                count1--;
-                count2--;
+           vector <int> ans; 
+         for(int i=0;i<n;i++){
+            int x=nums[i];
+            if(x == seat1) vote1++;
+            else if(x == seat2) vote2++;
+            else if(vote1 == 0) seat1=x, vote1=1;
+            else if(vote2 == 0) seat2=x, vote2=1;
+            else
+            vote1--,vote2--;
             }
-        }
 
-        count1 = 0;
-        count2 = 0;
-
-        for (const int num : nums) {
-            if (num == majority1) {
-                count1++;
-            } else if (num == majority2) {
-                count2++;
+            vote1=0;
+            vote2=0;
+            for(int i=0;i<n;i++){
+                if(nums[i] == seat1) vote1++;
+                else if(nums[i] == seat2) vote2++;
             }
-        }
 
-        std::vector<int> res;
+            if(vote1 > n/3) ans.push_back(seat1);
+            if(vote2 > n/3) ans.push_back(seat2);
+            if(vote1 <=n/3 &&  vote2 <= n/3) return ans
+            ;
 
-        if (count1 > nums.size() / 3) {
-            res.push_back(majority1);
-        }
-        if (count2 > nums.size() / 3) {
-            res.push_back(majority2);
-        }
+            return ans;
 
-        return res;        
     }
 };
