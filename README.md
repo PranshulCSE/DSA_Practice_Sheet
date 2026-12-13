@@ -81,6 +81,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
+| [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -136,6 +137,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
 | [0504-base-7](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0504-base-7) |
 ## Brainteaser
 |  |
