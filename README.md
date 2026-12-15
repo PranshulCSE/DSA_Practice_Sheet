@@ -50,6 +50,7 @@ This repo is a personal practice log built while preparing for placements — so
 | ------- |
 | [0007-reverse-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0050-powx-n) |
@@ -68,6 +69,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
@@ -126,6 +128,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
