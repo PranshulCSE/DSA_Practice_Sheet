@@ -77,6 +77,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0290-word-pattern](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 ## Two Pointers
 |  |
 | ------- |
@@ -142,6 +143,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 | [0504-base-7](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0504-base-7) |
 ## Brainteaser
 |  |
@@ -167,6 +169,7 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0242-valid-anagram) |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 ## Queue
 |  |
 | ------- |
@@ -176,6 +179,7 @@ This repo is a personal practice log built while preparing for placements — so
 | ------- |
 | [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 ## String Matching
 |  |
 | ------- |
@@ -192,4 +196,12 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
