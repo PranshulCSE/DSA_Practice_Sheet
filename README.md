@@ -82,6 +82,7 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
@@ -133,6 +134,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0038-count-and-say) |
+| [0125-valid-palindrome](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0205-isomorphic-strings) |
