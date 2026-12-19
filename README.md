@@ -86,6 +86,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0151-reverse-words-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -114,6 +115,7 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -144,6 +146,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0344-reverse-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
