@@ -88,6 +88,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0344-reverse-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
+| [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -152,6 +153,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 | [0504-base-7](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0504-base-7) |
+| [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -211,4 +213,8 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
