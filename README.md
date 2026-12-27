@@ -70,6 +70,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0202-happy-number) |
@@ -141,6 +142,7 @@ This repo is a personal practice log built while preparing for placements — so
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -235,4 +237,8 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0876-middle-of-the-linked-list) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
