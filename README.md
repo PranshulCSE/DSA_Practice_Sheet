@@ -80,6 +80,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0383-ransom-note](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
+| [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +92,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0345-reverse-vowels-of-a-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0876-middle-of-the-linked-list) |
@@ -163,6 +165,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0443-string-compression](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0451-sort-characters-by-frequency) |
 | [0504-base-7](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0504-base-7) |
+| [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0844-backspace-string-compare) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1768-merge-strings-alternately) |
@@ -241,4 +244,5 @@ This repo is a personal practice log built while preparing for placements — so
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
