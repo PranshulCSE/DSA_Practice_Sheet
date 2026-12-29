@@ -248,4 +248,8 @@ This repo is a personal practice log built while preparing for placements — so
 | [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
