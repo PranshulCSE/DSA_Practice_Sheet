@@ -171,6 +171,7 @@ This repo is a personal practice log built while preparing for placements — so
 | [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0844-backspace-string-compare) |
+| [1208-get-equal-substrings-within-budget](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1208-get-equal-substrings-within-budget) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1768-merge-strings-alternately](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1768-merge-strings-alternately) |
 ## Brainteaser
@@ -250,9 +251,18 @@ This repo is a personal practice log built while preparing for placements — so
 | [0003-longest-substring-without-repeating-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0567-permutation-in-string) |
+| [1208-get-equal-substrings-within-budget](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1208-get-equal-substrings-within-budget) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Database
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/0175-combine-two-tables) |
+## Binary Search
+|  |
+| ------- |
+| [1208-get-equal-substrings-within-budget](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1208-get-equal-substrings-within-budget) |
+## Prefix Sum
+|  |
+| ------- |
+| [1208-get-equal-substrings-within-budget](https://github.com/PranshulCSE/DSA_Practice_Sheet/tree/master/1208-get-equal-substrings-within-budget) |
 <!---LeetCode Topics End-->
